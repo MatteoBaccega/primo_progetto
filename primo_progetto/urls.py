@@ -21,6 +21,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', include("prima_app.urls", namespace="prima_app")),
     path('',include("seconda_app.urls", namespace="prima_app")),
-    path('prova_pratica_1',include("prova_pratica_1.urls", namespace="prova_pratica_1")),
+    #path('prova_pratica_1',include("prova_pratica_1.urls", namespace="prova_pratica_1")),
     path('news',include("news.urls", namespace="news"))
 ]
