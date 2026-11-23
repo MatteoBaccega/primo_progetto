@@ -5,6 +5,7 @@ INSTALLA DJANGO: pip install django (<pacchetto>)
 
 
 -- RUNNARE DJANGO
+manage.py makemigrations
 ESEGUIRE MIGRATIONS: python manage.py migrate
 ESEGUIRE RUNSERVER: python manage.py runserver
 
