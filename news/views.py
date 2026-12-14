@@ -168,3 +168,15 @@ def queryBase(request):
     }
 
     return render(request, 'query.html', context)
+# def giornalistaDetailView(request):
+#     articolo = get_object_or_404(Articolo)
+#     context = {"articolo": articolo}
+#     return render(request, "home.html",context)
+def giornalistaDetailView(request, pk):
+    giornalista = get_object_or_404(Giornalista, pk=pk)
+    articoli = Articolo.objects.filter(giornalista=giornalista)
+    context = {
+        "giornalista": giornalista,
+        "articoli": articoli,
+    }
+    return render(request, "giornalista_detail.html", context)
